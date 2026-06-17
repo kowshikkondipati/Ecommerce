@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8d668d5983214b14aba6c2d6feaad3eb" extends="task" label="Device_Request" max_length="40" name="x_2053360_e_comm_0_device_request" type="collection"/>
+</database>
